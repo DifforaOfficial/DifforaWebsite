@@ -1,9 +1,0 @@
-# Render Blueprint for the Diffora website (Node web service).
-# A Render Static Site also works: Publish Directory ".", no build command.
-services:
-  - type: web
-    name: diffora
-    runtime: node
-    plan: free
-    buildCommand: npm install --no-audit --no-fund
-    startCommand: npm start
